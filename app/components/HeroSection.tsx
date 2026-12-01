@@ -7,7 +7,7 @@ const HeroSection = () => {
     <section className="relative overflow-hidden rounded-3xl bg-muted p-6 sm:p-8">
       {/* handwritten annotation */}
       <div className="pointer-events-none absolute right-6 top-6 hidden rotate-[-6deg] font-script text-[28px] leading-[30px] text-accent sm:block">
-        hey there!
+        hey there!!!
         <svg className="ml-2 mt-1 h-8 w-12" viewBox="0 0 48 32" fill="none" aria-hidden>
           <path d="M44 2C36 14 24 22 6 26m0 0 8-7m-8 7 9 3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
         </svg>
