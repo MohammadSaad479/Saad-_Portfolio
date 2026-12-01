@@ -7,7 +7,7 @@ import { TbBrandFramerMotion } from "react-icons/tb";
 
 export const EMAIL = "saadqureshi479@gmail.com";
 export const GMAIL_COMPOSE = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=Contact via portfolio`;
-export const X_URL = "https://x.com/MohammadSa3918";
+export const X_URL = "https://x.com/mohammad_saaaad";
 export const GITHUB_URL = "https://github.com/MohammadSaad479";
 
 export type Tech = { name: string; icon: IconType };
