@@ -9,7 +9,7 @@ const Footer = () => (
     <p className="text-sm text-stone">
       © {new Date().getFullYear()} Mohammad Saad · <span className="font-script text-[20px] text-ink">made with care</span>
     </p>
-    <div className="flex gap-3 text-stone">
+    <div className="flex gap-4 text-stone">
       <Tooltip text="Twitter">
         <a href={X_URL} target="_blank" rel="noopener noreferrer" aria-label="Twitter" className="hover:text-accent">
           <TwitterXIcon className="size-4" />
